@@ -119,7 +119,7 @@ function EmployeeDashboard() {
         {/* Back Button */}
         <div className="mt-10">
           <Link
-            to="/"
+            to={"/"}
             className="bg-linear-to-r from-rose-500 to-purple-500 hover:from-rose-600 hover:to-purple-600 text-white font-semibold px-8 py-3 rounded-full shadow-lg transition duration-300 transform hover:scale-105"
           >
             ← Back to Welcome
